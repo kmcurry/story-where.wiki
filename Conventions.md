@@ -1,5 +1,7 @@
 _Rough Draft_
 
-* `lower_case_with_underscores` in code (variables and methods) - example: `postal_codes`
-* `lower-case-with-dashes` in URLs - example: `postal-codes`
+* `lower_case_with_underscores` in code; variables, methods, and file names
+     * example: `postal_codes`, `get_postal_codes`, `map_postal_codes.html`
+* `lower-case-with-dashes` in URLs
+     * example: `postal-codes`
 * No deviations from these conventions, including consistency in naming
