@@ -19,7 +19,7 @@ Process the Article XML files with Google NLP and load the results into the data
 
 We used a Python script, [nlp-run.py](https://github.com/kmcurry/story-where/blob/master/nlp-run.py), to transform with Google NLP. We used another Python script, [nlp-to-db.py](https://github.com/kmcurry/story-where/blob/master/nlp-run.py), to load the result into the database.
 
-_Note: [6 Article XML files](https://github.com/kmcurry/story-where/blob/master/nlp-run.py#L17) that were too long to process. This is a TODO, aka, Tech Debt._
+_Note: [6 Article XML files](https://github.com/kmcurry/story-where/blob/master/nlp-run.py#L17) were too long to process. This is a TODO, aka, Tech Debt._
 
 # 5. Transform and Load Geocoding
 Process the Entities in the databse with Google Maps API and load the results into the database.
