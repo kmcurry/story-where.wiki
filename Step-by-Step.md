@@ -6,7 +6,7 @@ We got our data as a ZIP file exported from [NAME OF SOFTWARE]
 # 2. Unpack Data
 Extract the zip and organize data into Articles
 
-We used a Python script, [unpack-articles.py](https://github.com/kmcurry/story-where/blob/master/unpack-articles.py) to create a directory of XML Article files
+We used a Python script, [unpack-articles.py](https://github.com/kmcurry/story-where/blob/master/unpack-articles.py) to create a directory of Article XML files
 > If filename ends in .xml and has classifier tag with value attribute set to article, move file to ~/articles/../filename.xml"
 
 # 3. Load Data
