@@ -14,7 +14,7 @@ Load organized Articles XML files into a database.
 
 We used a Python script, [articles-to-db.py](https://github.com/kmcurry/story-where/blob/master/articles-to-db.py), and loaded into PostgreSQL
 
-# 4. Transform and Load Google NLP
+# 4. Transform and Load NLP
 Process the Article XML files with Google NLP and load the results into the database.
 
 We used a Python script, [nlp-run.py](https://github.com/kmcurry/story-where/blob/master/nlp-run.py), to transform with Google NLP. We used another Python script, [nlp-to-db.py](https://github.com/kmcurry/story-where/blob/master/nlp-run.py), to load the result into the database.
